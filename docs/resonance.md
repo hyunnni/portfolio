@@ -31,7 +31,7 @@
   </tr>
   <tr>
     <td align="center"><sub>감정 데이터로 움직이는 전시 영상</sub></td>
-    <td align="center"><sub>달항아리 설치 전경</sub></td>
+    <td align="center"><sub>프로토타입 단계 작품</sub></td>
   </tr>
 </table>
 
