@@ -1,14 +1,16 @@
-# 🎮 상호작용하는 개발자
+# 왜?를 묻는 개발자
 
-사람과 서비스, 그리고 기술이 만나는 지점을 설계하고 구현합니다.
-사용자의 피드백을 듣고, 동료와 관점을 공유하며 더 나은 해결책을 함께 고민합니다.
-기술적 근거와 데이터를 바탕으로 사람과 기술이 자연스럽게 연결되는 안정적인 서비스를 만드는 것을 지향합니다.
+🇰🇷 한국어 | [🇺🇸 English](README-EN.md)
+
+사용자의 피드백을 듣고, 동료와 관점을 공유하며 함께 고민합니다.
+기술적 근거와 측정을 바탕으로 안정적인 서비스를 만드는 것을 지향합니다.
 
 ## Education
+
 - 중앙대학교 Art&Technology · 소프트웨어벤처융합전공
 - GPA **3.98 / 4.5**
-- SSAFY 15기 · 2026.01.07 ~ 현재
-- 관심 분야: **Backend · AI/Data Pipeline · Game Server · Game Client**
+- SSAFY 15기 · 2026.01.07 ~
+- 관심 분야: **Backend · Infra · AI/Data Pipeline**
 - Blog: [hyunjeekang.github.io](https://hyunjeekang.github.io)
 
 ## Tech Stack
@@ -19,7 +21,11 @@
 
 ### Backend & Database
 
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Spring Boot](<https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white>) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+### Infra & DevOps
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![GitLab CI](<https://img.shields.io/badge/GitLab%20CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white>) ![AWS EC2](<https://img.shields.io/badge/AWS%20EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white>) ![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white)
 
 ### AI & Data
 
@@ -31,120 +37,120 @@
 
 ### Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white) ![Claude Code](<https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white>)
 
 ## Projects
 
-### 1. CallMeBaby
+각 프로젝트의 구현 범위와 측정 조건은 상세 문서에 정리했습니다.
 
-<table width="100%">
-  <tr>
-    <td width="25%" align="center"><img src="./assets/callmebaby/call.png" height="160" alt="CallMeBaby 통화 화면" /><br /><sub>실시간 영상통화</sub></td>
-    <td width="25%" align="center"><img src="./assets/callmebaby/topics.png" height="160" alt="CallMeBaby 대화 주제 추천" /><br /><sub>AI 대화 주제 추천</sub></td>
-    <td width="25%" align="center"><img src="./assets/callmebaby/drawing.png" height="160" alt="CallMeBaby 공동 그림판" /><br /><sub>부모·아이 공동 그림판</sub></td>
-    <td width="25%" align="center"><img src="./assets/callmebaby/diary.png" height="160" alt="CallMeBaby AI 일기" /><br /><sub>통화 후 AI 일기</sub></td>
-  </tr>
-</table>
+| 프로젝트                                                 | 기간         | 한 줄 소개                                              |
+| -------------------------------------------------------- | ------------ | ------------------------------------------------------- |
+| [SHERLOG](#sherlog--장비-로그-사후-분석)                  | 2026.10 ~ 11 | 장비 로그 사후 분석 앱 (SEMES 기업연계) · 🏆 자율 우수 |
+| [SWITH](#swith--알고리즘-스터디-플랫폼)                   | 2026.08 ~ 10 | 알고리즘 스터디 플랫폼 · 🏆 특화 최우수                |
+| [CallMeBaby](#callmebaby--아이-말로-대화를-잇는-영상통화) | 2026.07 ~ 08 | 아이 말로 대화를 잇는 영상통화                          |
+| [소라게](#소라게--ai-임장-기록-서비스)                    | 2026.06      | AI 하자 분석과 시세를 담은 임장 기록 서비스             |
+| [Resonance](#resonance--뉴스-감정-미디어아트)             | 2025.02 ~ 07 | 뉴스 감정을 영상·소리로 바꾼 미디어아트                |
+| [Focus On/Off](#focus-onoff--eeg-뉴로피드백-게임)         | 2024.09 ~ 12 | 뇌파 집중도로 조작하는 뉴로피드백 게임                  |
+| [OpenGL SOR 모델러](#opengl-sor-모델러--3d-미로-게임)     | 2024.09 ~ 12 | 3D 모델러와 1인칭 미로 게임                             |
 
-| 항목 | 내용 |
-| --- | --- |
-| 소개 | 아동과 부모의 영상통화에서 아이의 발화를 STT로 변환하고, 대화 토픽·관심사 후보·근거 기반 그림일기를 생성하는 AI 서비스 |
-| 기간 · 규모 | 2026.07.06 ~ 2026.08.10 · 6명 |
-| 역할 | [ 팀장/AI ] 전체 일정·파트 간 협업 관리, 모델 학습·평가, AI-Backend-Frontend 연동 및 QA 담당 |
-| 기술 | Python, Whisper-small, LoRA, Redis, GPT-4.1, Backend API |
+### SHERLOG · 장비 로그 사후 분석
 
-#### 기여도 및 구현 내용
+![SHERLOG 공정 분석 결과 화면](./assets/sherlog/screen-summary.png)
 
-- 아동 음성 데이터 EDA·분할과 Whisper-small LoRA 파인튜닝
-- 관심사 후보를 자동 확정하지 않고 부모 확인 전 `PENDING` 상태로 전달하는 파이프라인 설계
-- STT 결과를 토픽·관심사·그림일기로 연결하고 AI-Backend-Frontend 간 데이터 계약 조율
-- 팀장으로서 데일리 스크럼, 파트별 협업 기준, 실제 통화 기반 QA를 운영
+**2026.10.07 ~ 11.23 · 6명 · 부팀장 / BE / Infra** · SSAFY 자율 프로젝트 우수 · 베스트 멤버
+Python · FastAPI · SQLite · Electron · GitLab CI · AWS EC2 · Docker
 
-#### 트러블슈팅
+Etch 장비 로그를 실행 흐름으로 복원하고 정상 기준과 비교해 원인 후보를 근거 줄과 함께 보여 주는 Windows 앱입니다.
 
-오프라인 CER이 개선되어도 실제 통화에서는 고유명사 붕괴, 배경 소음에 따른 VAD 분절, 서버 결과가 UI에 표시되지 않는 경로 문제가 남았습니다. 모델 지표만으로 완료를 판단하지 않고 실제 마이크 E2E 회귀 테스트를 별도 기준으로 두었습니다. 또한 통화방 단위 Redis CAS와 `eventId` 멱등성을 적용해 동일 통화방 STT 동시 저장 100건을 유실 없이 처리했습니다.
+- SQLite 쓰기 증폭 21배의 원인을 찾아 부분 인덱스로 바꿔 로그 저장 디스크 쓰기 **−63%**, 결과 저장 **201 → 95초**
+- 분석이 읽는 필드만 담은 경량 이벤트로 최대 메모리 **9.0 → 1.8GB**
+- EC2 GitLab 러너·미리보기 배포를 구축하고 CI 대기 **−40~55%**, MR AI 리뷰가 지적한 줄의 **88%** 머지 전 수정
 
-### 2. Resonance
+[분석 엔진 · CI/CD · 문제 해결 자세히 보기 →](./docs/sherlog.md)
 
-<table width="100%">
-  <tr>
-    <td width="58%" align="center"><img src="./assets/portfolio/resonance.png" height="250" alt="Resonance 전시 화면" /></td>
-    <td width="42%" valign="middle"><b>전시 화면</b><br /><br />수집한 글로벌 뉴스의 감정 데이터를 TouchDesigner 시각화와 사운드 아트로 표현했습니다. 관람객이 데이터 파이프라인의 결과를 실시간으로 경험할 수 있도록 구성했습니다.</td>
-  </tr>
-</table>
+### SWITH · 알고리즘 스터디 플랫폼
 
-| 항목 | 내용 |
-| --- | --- |
-| 소개 | 실시간 글로벌 뉴스를 수집·번역·감정 분석한 뒤 TouchDesigner 시각화와 사운드 아트에 연동한 미디어아트 프로젝트 |
-| 기간 · 규모 | 2025.02 ~ 2025.07 · 4명 |
-| 역할 | [ 개발 ] 뉴스 수집·번역·AI감정 분석·저장·OSC 연동·전시 운영 자동화 개발 |
-| 기술 | Python, Transformers, SQLite, OSC, TouchDesigner |
+![SWITH 웹 IDE 채점 화면](./assets/swith/screen-ide.png)
 
-#### 기여도 및 구현 내용
+**2026.08.12 ~ 10.02 · 6명 · BE / AI 연동** · SSAFY 특화 프로젝트 최우수
+Java 21 · Spring Boot 4 · PostgreSQL · Redis · gpt-5-mini
 
-- 뉴스 수집 → 번역 → 감정 분석 → SQLite 저장 → OSC 전송 파이프라인 구축
-- RoBERTa와 BART-MNLI 결과를 결합해 감정 분석 분포 개선
-- 주기적 데이터 수집·전송과 `subprocess` 기반 독립 실행 구조 구현
-- TouchDesigner에 실시간 감정 데이터를 전달하고 전시 운영 자동화
+문제 추천 · 웹 IDE 채점 · 음성 토론 · AI 리포트를 하나로 이은 스터디 플랫폼입니다.
 
-#### 트러블슈팅
+- Refresh 토큰 회전을 Redis Lua로 원자 처리하고, 10초 재시도 멱등으로 **새로고침 연타 로그아웃** 해결
+- 평가셋으로 모델 5종을 비교해 gpt-5-mini 선정, 호출당 **51.8 → 21.2 크레딧**, 문제당 비교 **4 → 1회**
+- LLM 앞에서 대조표를 계산하고 뒤에서 인용을 검증하는 AI 분석 파이프라인
 
-단일 감정 모델 사용 시 뉴스 헤드라인의 대부분이 중립으로 분류되어 시각적 표현이 제한되었습니다. 두 모델의 결과를 결합하고 중립 확률에 휴리스틱 페널티를 적용해 중립 편향을 80% 이상에서 15% 미만으로 낮췄습니다. 전시 1주 전 외부 뉴스 API 장애가 발생했을 때는 대체 데이터 소스로 전환해 3일간 매일 10~19시 무중단 운영을 이어갔습니다.
+[인증 · AI 파이프라인 · 문제 해결 자세히 보기 →](./docs/swith.md)
 
-### 3. Focus On/Off
+### CallMeBaby · 아이 말로 대화를 잇는 영상통화
 
-<table width="100%">
-  <tr>
-    <td width="58%" align="center"><img src="./assets/portfolio/focus-on-off.png" height="250" alt="Focus On/Off 결과 화면" /></td>
-    <td width="42%" valign="middle"><b>게임 결과 화면</b><br /><br />게임 중 수집한 EEG 집중도 데이터를 그래프로 보여주고, 플레이 결과 이미지와 함께 사용자가 자신의 집중 흐름을 돌아볼 수 있도록 구성했습니다.</td>
-  </tr>
-</table>
+![CallMeBaby 통화 중 주제 추천 화면](./assets/callmebaby/screen-call.jpg)
 
-| 항목 | 내용 |
-| --- | --- |
-| 소개 | NeuroSky MindWave의 EEG 데이터를 게임 조작과 결과 화면에 연결한 뉴로피드백 게임. 사용자의 집중도 변화를 게임 플레이와 웹 시각화로 확인할 수 있다. |
-| 기간 · 규모 | 2024.09 ~ 2024.12 · 4명 |
-| 역할 | [ 팀장/Web ] Web·Frontend·Backend 개발, Unity-웹 연동 |
-| 기술 | Unity, NeuroSky MindWave, Node.js, Express.js, React, Chart.js |
+**2026.07.06 ~ 08.10 · 6명 · 팀장 / AI** · 베스트 멤버
+Python · Whisper-small + LoRA · Kiwi · E5 · GPT-4.1 · Spring Boot · Redis · LiveKit
 
-#### 기여도 및 구현 내용
+아이 발화로 대화 주제를 제안하고, 통화가 끝나면 그림일기를 만드는 영상통화 서비스입니다.
 
-- Unity WebRequest와 Node.js/Express REST API 사이의 JSON 통신 규격 설계
-- EEG 집중도 배열과 게임 결과 이미지를 React 결과 화면에 연결
-- 집중도 변화 그래프와 결과 이미지 페이지 구현
-- 팀 일정·역할 조율 및 프로젝트 발표·시연 진행
+- Whisper-small을 LoRA로 학습해 아동 STT 오류율(raw CER) **13.22 → 8.98%**
+- 통화방 전역 잠금을 Redis CAS로 바꿔 동시 저장 100건 유실 **0건**, 다른 방 응답 **1초 이내**
+- 관심사는 부모 승인 뒤 확정, 근거 없는 일기는 실패 처리해 AI가 혼자 판단하지 않게 설계
 
-#### 트러블슈팅
+[STT 학습 · AI 파이프라인 · 동시성 자세히 보기 →](./docs/call-me-baby.md)
 
-게임 결과 이미지를 Base64로 전송할 때 Express의 기본 Request Body 제한을 초과해 요청이 실패했습니다. 전시 환경이 1인 플레이 후 결과를 전송하는 구조라는 점을 고려해 이미지 저장소를 추가하는 대신 서버의 JSON 수신 제한을 조정하고 데이터 검증을 보강했습니다. 이후 50명 사용자 테스트를 장애 없이 완료했습니다.
+### 소라게 · AI 임장 기록 서비스
 
-### 4. OpenGL SOR 모델러 및 3D 미로 게임
+![소라게 AI 리포트 화면](./assets/soragae/screen-report.png)
 
-<table width="100%">
-  <tr>
-    <td width="70%" align="center"><img src="./assets/portfolio/opengl-sor.png" height="235" alt="OpenGL SOR 모델러와 3D 미로" /></td>
-    <td width="30%" valign="middle"><b>모델러와 미로 게임</b><br /><br />SOR 모델러로 생성한 의료 도구를 3D 미로에 배치하고, 점·선·면 표현과 재질·명도 변화를 확인할 수 있도록 구성했습니다.</td>
-  </tr>
-</table>
+**2026.06 · 2명 · 팀장 / 백엔드** · SSAFY 1학기 관통 프로젝트
+Java · Spring Boot · JPA · MySQL · FastAPI · Qwen-VL (llama.cpp) · Vue 3
 
-| 항목 | 내용 |
-| --- | --- |
-| 소개 | 2D 입력 좌표를 회전시켜 3D 모델을 생성하는 SOR 모델러와, 생성한 의료 도구를 활용한 1인칭 미로 게임입니다. 소아암 환우의 수술 불안을 낮추는 게이미피케이션 시뮬레이터를 목표로 기획했습니다. |
-| 기간 · 규모 | 2024.09 ~ 2024.12 · 3명 |
-| 역할 | [ 팀장/개발 ] SOR 모델러 전담 개발, 3D 미로 게임 이동·충돌 처리 공동 구현 |
-| 기술 | C++, OpenGL, GLUT |
+현장 체크리스트 · 사진 · 메모를 남기면 AI 하자 분석과 주변 시세를 종합해 계약 전 확인 사항을 리포트로 보여 줍니다.
 
-#### 기여도 및 구현 내용
+- 단계별 계측으로 국토부 API 순차 호출 병목을 찾아 캐시·입력 해시·제한 병렬로 시세 분석 **7.1 → 2.4초**
+- 하자 분석을 YOLO에서 VLM으로 바꿔 사진 분석 **11.3 → 5.1초**, 사진 저장과 분석은 커밋 후 비동기로 분리
 
-- SOR 회전 알고리즘, 삼각형 면 생성, 외적 기반 법선 벡터 계산 구현
-- 조명·재질·Flat/Smooth Shading과 점·선·면 보기 모드 구현
-- 생성한 모델을 DAT 파일로 저장하고 미로에서 의료 도구 오브젝트로 재사용
-- `gluLookAt` 기반 1인칭 이동, 20×20 격자 기반 벽 충돌·탈출 판정, 미니맵 구현
-- 모델러 기능은 전담하고 게임 이동·충돌은 공동 구현
+[시세 최적화 · VLM 전환 자세히 보기 →](./docs/soragae.md)
 
-#### 트러블슈팅
+### Resonance · 뉴스 감정 미디어아트
 
-초기에는 `Modeler` 클래스에 입력 처리, 모델 생성, 파일 저장, 렌더링 책임이 집중되어 기능을 수정할 때 영향 범위가 커졌습니다. 이후 모델 데이터, SOR 생성, 파일 입출력, 렌더링을 역할별 클래스로 분리하는 리팩터링을 진행해 변경 지점을 좁혔습니다. 게임에서는 렌더링과 충돌 판정에 동일한 격자 데이터를 사용해 화면에 보이는 벽과 실제 이동 제한이 어긋나지 않도록 했습니다.
+![Resonance 전시 화면](./assets/resonance/main.jpg)
+
+**2025.02 ~ 07 · 4명 · 개발 / 데이터 파이프라인** · 중앙대학교 졸업 전시
+Python · Transformers · SQLite · OSC · TouchDesigner
+
+세계 뉴스 헤드라인의 감정을 분석해 달항아리 영상과 공명음으로 표현했습니다.
+
+- 두 모델 결과 결합과 중립 페널티로 중립 분류 **80% 이상 → 15% 미만**
+- 전시 1주 전 API 장애에 수집 소스만 교체해 **3일간 무중단** 운영
+
+[분석과 전시 운영 자세히 보기 →](./docs/resonance.md)
+
+### Focus On/Off · EEG 뉴로피드백 게임
+
+![Focus On/Off 결과 화면](./assets/portfolio/focus-on-off.png)
+
+**2024.09 ~ 12 · 4명 · 팀장 / Web**
+Unity · NeuroSky MindWave · Express · React · Chart.js
+
+집중도 데이터를 게임 플레이와 결과 그래프로 연결했습니다.
+
+- Unity ↔ Express JSON 규격 설계, Base64 이미지 전송 실패를 해결해 **사용자 테스트 50명** 장애 없이 완료
+
+[게임 · 웹 연동 자세히 보기 →](./docs/focus-on-off.md)
+
+### OpenGL SOR 모델러 · 3D 미로 게임
+
+![SOR 모델러와 3D 미로](./assets/portfolio/opengl-sor.png)
+
+**2024.09 ~ 12 · 3명 · 팀장 / 개발**
+C++ · OpenGL · GLUT
+
+2D 좌표로 3D 의료 도구 모델을 만들고, 그 모델을 1인칭 미로에 배치했습니다.
+
+- SOR 회전 · 삼각형 면 · 외적 법선 · Shading을 전담 구현하고, 렌더링과 충돌이 같은 격자를 쓰게 해 벽과 이동 제한을 일치
+
+[모델 생성과 미로 구현 자세히 보기 →](./docs/computer-graphics.md)
 
 ## Contact
 
